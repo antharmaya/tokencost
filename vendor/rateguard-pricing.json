@@ -660,11 +660,10 @@
     {
       "id": "gemini-4-argon",
       "provider": "google",
-      "input": 2,
-      "output": 10,
-      "cacheRead": 0.1,
-      "priceChangesOn": "2026-12-01",
-      "note": "Launch pricing; Google lists $4/$20 (cache $0.20) from 2026-12-01.",
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.2,
+      "note": "List price from 2026-12-01, as Google announced on this page (launch price was $2/$10, cache $0.10). The page no longer lists the model on 2026-12-27.",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
       "seenAt": "2026-10-21"
     },
